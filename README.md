@@ -11,11 +11,13 @@ Your contributions are always welcome!
 ## Hardware Compatibility & VRAM Calculators
 
 [![Can I Run This LLM?](https://can-i.jybzer.workers.dev/api/badge.svg?lab=llm&tier=ok&label=Can+I+Run+This+LLM%3F&status=2540%2B+GPU+Configs)](https://can-i-run-llm.jybzer.workers.dev)
-[![Can-I-Self-Host](https://can-i.jybzer.workers.dev/api/badge.svg?lab=home&tier=ok&label=Can-I-Self-Host&status=560%2B+Home+Servers)](https://can-i-self-host.jybzer.workers.dev)
+[![Can-I-Self-Host](https://can-i.jybzer.workers.dev/api/badge.svg?lab=home&tier=ok&label=Can-I-Self-Host&status=857%2B+Home+Servers)](https://can-i-self-host.jybzer.workers.dev)
+[![Can-I-3D-Print](https://can-i.jybzer.workers.dev/api/badge.svg?lab=3d&tier=ok&label=Can-I-3D-Print&status=930%2B+3D+Profiles)](https://can-i-3d-print.jybzer.workers.dev)
 
 - [Can I Run This LLM?](https://can-i-run-llm.jybzer.workers.dev) - Instant GPU & Apple Silicon VRAM compatibility calculator across 2,540+ local LLM × hardware combinations (`Ollama`, `LM Studio`, `GGUF Q4_K_M / Q8_0`, real-world `tok/s`), plus zero-dependency CLI (`npx can-i-run-this-llm`).
 - [Can-I-Self-Host](https://can-i-self-host.jybzer.workers.dev) - Hardware sizing, RAM headroom, and idle power calculator for running local AI, Immich, Jellyfin, and Nextcloud 24/7 on silent Mini-PCs (`Intel N100/N150`, `Beelink`, `Minisforum`) and NAS (`npx can-i-self-host`).
-- [Can I ? Hardware Hub](https://can-i.jybzer.workers.dev) - Unified instant hardware compatibility search engine & [Chrome/Edge Manifest V3 extension](https://github.com/Jybzer/can-i-extension).
+- [Can-I-3D-Print](https://can-i-3d-print.jybzer.workers.dev) - Deterministic 3D printer × filament compatibility, active drying, nozzle abrasion & Bambu AMS / OrcaSlicer `.JSON` generator (`npx can-i-3d-print`).
+- [Can I ? Hardware Hub](https://can-i.jybzer.workers.dev) - Unified instant hardware compatibility search engine (`npx can-i-tools`) & [Chrome, Edge & Firefox Manifest V3 extension](https://github.com/Jybzer/can-i-extension).
 
 ## Inference Engine
 
