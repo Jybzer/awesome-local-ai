@@ -8,6 +8,15 @@ Your contributions are always welcome!
 - [awesome-local-llms](https://github.com/vince-lam/awesome-local-llms) - Table of open-source local LLM inference projects with their GitHub metrics.
 - [llama-police](https://huyenchip.com/llama-police.html) - A list of Open Source LLM Tools from [Chip Huyen](https://huyenchip.com)
 
+## Hardware Compatibility & VRAM Calculators
+
+[![Can I Run This LLM?](https://can-i.jybzer.workers.dev/api/badge.svg?lab=llm&tier=ok&label=Can+I+Run+This+LLM%3F&status=2540%2B+GPU+Configs)](https://can-i-run-llm.jybzer.workers.dev)
+[![Can-I-Self-Host](https://can-i.jybzer.workers.dev/api/badge.svg?lab=home&tier=ok&label=Can-I-Self-Host&status=560%2B+Home+Servers)](https://can-i-self-host.jybzer.workers.dev)
+
+- [Can I Run This LLM?](https://can-i-run-llm.jybzer.workers.dev) - Instant GPU & Apple Silicon VRAM compatibility calculator across 2,540+ local LLM × hardware combinations (`Ollama`, `LM Studio`, `GGUF Q4_K_M / Q8_0`, real-world `tok/s`), plus zero-dependency CLI (`npx can-i-run-this-llm`).
+- [Can-I-Self-Host](https://can-i-self-host.jybzer.workers.dev) - Hardware sizing, RAM headroom, and idle power calculator for running local AI, Immich, Jellyfin, and Nextcloud 24/7 on silent Mini-PCs (`Intel N100/N150`, `Beelink`, `Minisforum`) and NAS (`npx can-i-self-host`).
+- [Can I ? Hardware Hub](https://can-i.jybzer.workers.dev) - Unified instant hardware compatibility search engine & [Chrome/Edge Manifest V3 extension](https://github.com/Jybzer/can-i-extension).
+
 ## Inference Engine
 
 | Repository                                                      | Description                                                                          | Supported model formats | CPU/GPU Support | UI  | language    | Platform Type |
